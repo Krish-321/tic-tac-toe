@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tic Tac Toe</h1>
+
+  <div class="controls">
+    <label for="mode">Mode:</label>
+    <select id="mode">
+      <option value="pvc" selected>Player vs Computer</option>
+      <option value="pvp">Player vs Player</option>
+    </select>
+
+    <label for="difficulty" id="difficultyLabel">Difficulty:</label>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard" selected>Hard</option>
+    </select>
+
+    <button id="restartBtn">Restart</button>
+    <button id="resetScoresBtn">Reset Scores</button>
+  </div>
+
+  <div class="scoreboard">
+    <div>Player X: <span id="playerScore">0</span></div>
+    <div id="playerO_label">Computer O: <span id="playerO_score">0</span></div>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h2 id="modal-message"></h2>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
